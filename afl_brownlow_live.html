@@ -19,22 +19,23 @@ current season.">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Source+Sans+Pro:wght@400;700&display=swap" rel="stylesheet">
 
-<script src="site_libs/header-attrs-2.26/header-attrs.js"></script>
+<script src="site_libs/header-attrs-2.32/header-attrs.js"></script>
 <script src="site_libs/jquery-3.6.0/jquery-3.6.0.min.js"></script>
 <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
-<link href="site_libs/bootstrap-5.2.2/bootstrap.min.css" rel="stylesheet" />
-<script src="site_libs/bootstrap-5.2.2/bootstrap.bundle.min.js"></script>
-<script src="site_libs/bs3compat-0.4.2/transition.js"></script>
-<script src="site_libs/bs3compat-0.4.2/tabs.js"></script>
-<script src="site_libs/bs3compat-0.4.2/bs3compat.js"></script>
+<link href="site_libs/bootstrap-5.3.8/bootstrap.min.css" rel="stylesheet" />
+<script src="site_libs/bootstrap-5.3.8/bootstrap.bundle.min.js"></script>
+<script src="site_libs/bs3compat-0.12.0/transition.js"></script>
+<script src="site_libs/bs3compat-0.12.0/tabs.js"></script>
+<script src="site_libs/bs3compat-0.12.0/bs3compat.js"></script>
 <script src="site_libs/navigation-1.1/tabsets.js"></script>
 <script src="site_libs/core-js-2.5.3/shim.min.js"></script>
-<script src="site_libs/react-17.0.0/react.min.js"></script>
-<script src="site_libs/react-17.0.0/react-dom.min.js"></script>
-<script src="site_libs/reactwidget-1.0.0/react-tools.js"></script>
-<script src="site_libs/htmlwidgets-1.6.2/htmlwidgets.js"></script>
-<link href="site_libs/reactable-0.4.4/reactable.css" rel="stylesheet" />
-<script src="site_libs/reactable-binding-0.4.4/reactable.js"></script>
+<script src="site_libs/react-18.2.0/react.min.js"></script>
+<script src="site_libs/react-18.2.0/react-dom.min.js"></script>
+<script src="site_libs/reactwidget-2.0.0/react-tools.js"></script>
+<link href="site_libs/htmltools-fill-0.5.9/fill.css" rel="stylesheet" />
+<script src="site_libs/htmlwidgets-1.6.4/htmlwidgets.js"></script>
+<link href="site_libs/reactable-0.4.5/reactable.css" rel="stylesheet" />
+<script src="site_libs/reactable-binding-0.4.5/reactable.js"></script>
 <link href="site_libs/ionicons-2.0.1/css/ionicons.min.css" rel="stylesheet" />
 <link rel="icon" href="favicon.ico" />
 <link rel="manifest" href="manifest.json">
@@ -415,48 +416,48 @@ error loading the data.</span></p>
 <div class="d-flex flex-wrap">
 <div id="leaderboard-div" class="m-1">
 <h4>Current Leaderboard</h4>
-<div class="reactable html-widget html-fill-item-overflow-hidden html-fill-item" id="brownlow-live-leaderboard" style="width:auto;height:auto;"></div>
+<div class="reactable html-widget html-fill-item" id="brownlow-live-leaderboard" style="width:auto;height:auto;"></div>
 <script type="application/json" data-for="brownlow-live-leaderboard">{"x":{"tag":{"name":"Reactable","attribs":{"data":{"Image":[],"Player":[],"Votes":[]},"columns":[{"id":"Image","name":"Image","type":"character","align":"center","show":false},{"id":"Player","name":"Player","type":"character","align":"left","defaultSortDesc":false,"cell":"function(cellInfo) { return playerDisplay(cellInfo) }","html":true,"minWidth":250},{"id":"Votes","name":"Current Votes","type":"numeric","align":"center","minWidth":70,"style":{"fontWeight":"bold"}}],"sortable":false,"pagination":false,"className":"afl-table","theme":{"borderColor":"#dfe2e5","highlightColor":"#f0f5f9","cellPadding":"4px 5px","searchInputStyle":{"width":"100%"}},"language":{"filterPlaceholder":"search","noData":"","pageNext":"❯","pagePrevious":"❮","pageInfo":"{rowStart}–{rowEnd} of {rows} entries","pageNextLabel":"Next page","pagePreviousLabel":"Previous page"},"elementId":"brownlow-live-leaderboard","dataKey":"9b916baa484f7a53f0892bd8c8a79aff"},"children":[]},"class":"reactR_markup"},"evals":["tag.attribs.columns.1.cell"],"jsHooks":[]}</script>
 </div>
 <div class="m-1">
 <h4>Win Probability</h4>
-<div class="reactable html-widget html-fill-item-overflow-hidden html-fill-item" id="brownlow-live-winner" style="width:auto;height:auto;"></div>
+<div class="reactable html-widget html-fill-item" id="brownlow-live-winner" style="width:auto;height:auto;"></div>
 <script type="application/json" data-for="brownlow-live-winner">{"x":{"tag":{"name":"Reactable","attribs":{"data":{"Image":[],"Player":[],"Votes":[],"Winner":[]},"columns":[{"id":"Image","name":"Image","type":"character","align":"center","show":false},{"id":"Player","name":"Player","type":"character","align":"left","defaultSortDesc":false,"cell":"function(cellInfo) { return playerDisplay(cellInfo) }","html":true,"minWidth":195},{"id":"Votes","name":"Pred. Votes","type":"numeric","align":"center","format":{"cell":{"digits":1},"aggregated":{"digits":1}},"minWidth":60},{"id":"Winner","name":"Win %","type":"numeric","align":"center","format":{"cell":{"digits":1,"percent":true},"aggregated":{"digits":1,"percent":true}},"minWidth":65,"style":{"fontWeight":"bold"}}],"sortable":false,"pagination":false,"className":"afl-table","theme":{"borderColor":"#dfe2e5","highlightColor":"#f0f5f9","cellPadding":"4px 5px","searchInputStyle":{"width":"100%"}},"language":{"filterPlaceholder":"search","noData":"","pageNext":"❯","pagePrevious":"❮","pageInfo":"{rowStart}–{rowEnd} of {rows} entries","pageNextLabel":"Next page","pagePreviousLabel":"Previous page"},"elementId":"brownlow-live-winner","dataKey":"a7dbf714fcaaf895953e700492d89de7"},"children":[]},"class":"reactR_markup"},"evals":["tag.attribs.columns.1.cell"],"jsHooks":[]}</script>
 </div>
 <div class="m-1">
 <h4>Most 3 Vote Games</h4>
-<div class="reactable html-widget html-fill-item-overflow-hidden html-fill-item" id="brownlow-live-most-3-vote-games" style="width:auto;height:auto;"></div>
+<div class="reactable html-widget html-fill-item" id="brownlow-live-most-3-vote-games" style="width:auto;height:auto;"></div>
 <script type="application/json" data-for="brownlow-live-most-3-vote-games">{"x":{"tag":{"name":"Reactable","attribs":{"data":{"Image":[],"Player":[],"Games3Votes":[],"MostGames3Votes":[]},"columns":[{"id":"Image","name":"Image","type":"character","align":"center","show":false},{"id":"Player","name":"Player","type":"character","align":"left","defaultSortDesc":false,"cell":"function(cellInfo) { return playerDisplay(cellInfo) }","html":true,"minWidth":195},{"id":"Games3Votes","name":"3 Vote Games","type":"numeric","align":"center","minWidth":60},{"id":"MostGames3Votes","name":"Most %","type":"numeric","align":"center","format":{"cell":{"digits":1,"percent":true},"aggregated":{"digits":1,"percent":true}},"minWidth":65,"style":{"fontWeight":"bold"}}],"sortable":false,"pagination":false,"className":"afl-table","theme":{"borderColor":"#dfe2e5","highlightColor":"#f0f5f9","cellPadding":"4px 5px","searchInputStyle":{"width":"100%"}},"language":{"filterPlaceholder":"search","noData":"","pageNext":"❯","pagePrevious":"❮","pageInfo":"{rowStart}–{rowEnd} of {rows} entries","pageNextLabel":"Next page","pagePreviousLabel":"Previous page"},"elementId":"brownlow-live-most-3-vote-games","dataKey":"96207a905e483f3a84358d867d2fe58d"},"children":[]},"class":"reactR_markup"},"evals":["tag.attribs.columns.1.cell"],"jsHooks":[]}</script>
 </div>
 <div class="m-1">
 <h4>Most Games Polling</h4>
-<div class="reactable html-widget html-fill-item-overflow-hidden html-fill-item" id="brownlow-live-most-games-polled" style="width:auto;height:auto;"></div>
+<div class="reactable html-widget html-fill-item" id="brownlow-live-most-games-polled" style="width:auto;height:auto;"></div>
 <script type="application/json" data-for="brownlow-live-most-games-polled">{"x":{"tag":{"name":"Reactable","attribs":{"data":{"Image":[],"Player":[],"GamesPolling":[],"MostGamesPolling":[]},"columns":[{"id":"Image","name":"Image","type":"character","align":"center","show":false},{"id":"Player","name":"Player","type":"character","align":"left","defaultSortDesc":false,"cell":"function(cellInfo) { return playerDisplay(cellInfo) }","html":true,"minWidth":195},{"id":"GamesPolling","name":"Games Polled","type":"numeric","align":"center","minWidth":60},{"id":"MostGamesPolling","name":"Most %","type":"numeric","align":"center","format":{"cell":{"digits":1,"percent":true},"aggregated":{"digits":1,"percent":true}},"minWidth":65,"style":{"fontWeight":"bold"}}],"sortable":false,"pagination":false,"className":"afl-table","theme":{"borderColor":"#dfe2e5","highlightColor":"#f0f5f9","cellPadding":"4px 5px","searchInputStyle":{"width":"100%"}},"language":{"filterPlaceholder":"search","noData":"","pageNext":"❯","pagePrevious":"❮","pageInfo":"{rowStart}–{rowEnd} of {rows} entries","pageNextLabel":"Next page","pagePreviousLabel":"Previous page"},"elementId":"brownlow-live-most-games-polled","dataKey":"cc3af8346f9a288061bd9a45dff7d9a8"},"children":[]},"class":"reactR_markup"},"evals":["tag.attribs.columns.1.cell"],"jsHooks":[]}</script>
 </div>
 </div>
 <h4>All players</h4>
 <p class="small my-1"><b>Note:</b> table is limited to players with a predicted votes tally of at least 0.5 votes. ✖ denotes ineligible players. Probabilities are only displayed if the event occurred in at least one simulation.</p>
-<div class="reactable html-widget html-fill-item-overflow-hidden html-fill-item" id="brownlow-live" style="width:auto;height:auto;"></div>
+<div class="reactable html-widget html-fill-item" id="brownlow-live" style="width:auto;height:auto;"></div>
 <script type="application/json" data-for="brownlow-live">{"x":{"tag":{"name":"Reactable","attribs":{"data":{"Rank":[],"Image":[],"Player":[],"Team":[],"ActualVotes":[],"Diff":[],"Votes":[],"First":[],"Winner":[],"Games3Votes":[],"MostGames3Votes":[],"GamesPolling":[],"MostGamesPolling":[]},"columns":[{"id":"Rank","name":"Rank","type":"numeric","sortNALast":true,"minWidth":45,"align":"center","defaultSortDesc":false,"style":{"fontWeight":"bold"}},{"id":"Image","name":"Image","type":"character","sortNALast":true,"minWidth":60,"align":"center","show":false},{"id":"Player","name":"Player","type":"character","sortNALast":true,"minWidth":180,"align":"left","filterable":true,"defaultSortDesc":false,"cell":"function(cellInfo) { return playerDisplay(cellInfo) }","html":true,"className":"sticky","headerClassName":"sticky"},{"id":"Team","name":"Team","type":"character","sortNALast":true,"minWidth":50,"align":"center","filterable":true,"defaultSortDesc":false},{"id":"ActualVotes","name":"Current Votes","type":"numeric","sortNALast":true,"minWidth":65,"align":"center","style":{"fontWeight":"bold"}},{"id":"Diff","name":"+/-","type":"numeric","sortNALast":true,"minWidth":45,"align":"center","format":{"cell":{"digits":1},"aggregated":{"digits":1}},"cell":"function(cellInfo) { return cellInfo.value > 0 ? `+${cellInfo.value}` : cellInfo.value }","html":true},{"id":"Votes","name":"Pred. Votes","type":"numeric","sortNALast":true,"minWidth":50,"align":"center","format":{"cell":{"digits":1},"aggregated":{"digits":1}},"style":{"fontWeight":"bold"}},{"id":"First","name":"Most Votes","type":"numeric","sortNALast":true,"minWidth":50,"align":"center","format":{"cell":{"digits":1,"percent":true},"aggregated":{"digits":1,"percent":true}}},{"id":"Winner","name":"Win","type":"numeric","sortNALast":true,"minWidth":50,"align":"center","format":{"cell":{"digits":1,"percent":true},"aggregated":{"digits":1,"percent":true}},"style":{"fontWeight":"bold"}},{"id":"Games3Votes","name":"3 Vote Games","type":"numeric","sortNALast":true,"minWidth":60,"align":"center"},{"id":"MostGames3Votes","name":"Most 3 Votes","type":"numeric","sortNALast":true,"minWidth":60,"align":"center","format":{"cell":{"digits":1,"percent":true},"aggregated":{"digits":1,"percent":true}}},{"id":"GamesPolling","name":"Games Polled","type":"numeric","sortNALast":true,"minWidth":60,"align":"center"},{"id":"MostGamesPolling","name":"Most Games","type":"numeric","sortNALast":true,"minWidth":60,"align":"center","format":{"cell":{"digits":1,"percent":true},"aggregated":{"digits":1,"percent":true}}}],"defaultSortDesc":true,"defaultSorted":[{"id":"Rank","desc":false}],"defaultPageSize":20,"showPageSizeOptions":true,"pageSizeOptions":[10,15,20,50,100],"showSortIcon":false,"className":"afl-table table-condensed","theme":{"borderColor":"#dfe2e5","highlightColor":"#f0f5f9","cellPadding":"4px 5px","searchInputStyle":{"width":"100%"}},"language":{"filterPlaceholder":"search","noData":"","pageNext":"❯","pagePrevious":"❮","pageInfo":"{rowStart}–{rowEnd} of {rows} entries","pageNextLabel":"Next page","pagePreviousLabel":"Previous page"},"elementId":"brownlow-live","dataKey":"42820a11596757f483797801868db3d2"},"children":[]},"class":"reactR_markup"},"evals":["tag.attribs.columns.2.cell","tag.attribs.columns.5.cell"],"jsHooks":[]}</script>
 <div class="d-flex flex-wrap">
 <div class="m-1">
 <h4>Team Votes</h4>
-<div class="reactable html-widget html-fill-item-overflow-hidden html-fill-item" id="brownlow-live-teams" style="width:auto;height:auto;"></div>
+<div class="reactable html-widget html-fill-item" id="brownlow-live-teams" style="width:auto;height:auto;"></div>
 <script type="application/json" data-for="brownlow-live-teams">{"x":{"tag":{"name":"Reactable","attribs":{"data":{"Image":[],"Player":[],"ActualVotes":[],"Votes":[]},"columns":[{"id":"Image","name":"Image","type":"character","align":"center","show":false},{"id":"Player","name":"Team","type":"character","align":"left","defaultSortDesc":false,"cell":"function(cellInfo) { return playerDisplay(cellInfo) }","html":true,"minWidth":100},{"id":"ActualVotes","name":"Current Votes","type":"numeric","align":"center","minWidth":70},{"id":"Votes","name":"Pred. Votes","type":"numeric","align":"center","format":{"cell":{"digits":1},"aggregated":{"digits":1}},"minWidth":60,"style":{"fontWeight":"bold"}}],"defaultSortDesc":true,"pagination":false,"showSortIcon":false,"className":"afl-table","theme":{"borderColor":"#dfe2e5","highlightColor":"#f0f5f9","cellPadding":"4px 5px","searchInputStyle":{"width":"100%"}},"language":{"filterPlaceholder":"search","noData":"","pageNext":"❯","pagePrevious":"❮","pageInfo":"{rowStart}–{rowEnd} of {rows} entries","pageNextLabel":"Next page","pagePreviousLabel":"Previous page"},"elementId":"brownlow-live-teams","dataKey":"5c6e82f34fd61b7e0e805a02b61ee989"},"children":[]},"class":"reactR_markup"},"evals":["tag.attribs.columns.1.cell"],"jsHooks":[]}</script>
 </div>
 <div class="m-1">
 <h4>Winners</h4>
-<div class="reactable html-widget html-fill-item-overflow-hidden html-fill-item" id="brownlow-live-winners" style="width:auto;height:auto;"></div>
+<div class="reactable html-widget html-fill-item" id="brownlow-live-winners" style="width:auto;height:auto;"></div>
 <script type="application/json" data-for="brownlow-live-winners">{"x":{"tag":{"name":"Reactable","attribs":{"data":{"Winners":[],"Probability":[]},"columns":[{"id":"Winners","name":"Winners","type":"character","align":"left","defaultSortDesc":false,"minWidth":255},{"id":"Probability","name":"%","type":"numeric","align":"center","format":{"cell":{"digits":1,"percent":true},"aggregated":{"digits":1,"percent":true}},"minWidth":65,"style":{"fontWeight":"bold"}}],"sortable":false,"pagination":false,"className":"afl-table","theme":{"borderColor":"#dfe2e5","highlightColor":"#f0f5f9","cellPadding":"4px 5px","searchInputStyle":{"width":"100%"}},"language":{"filterPlaceholder":"search","noData":"","pageNext":"❯","pagePrevious":"❮","pageInfo":"{rowStart}–{rowEnd} of {rows} entries","pageNextLabel":"Next page","pagePreviousLabel":"Previous page"},"elementId":"brownlow-live-winners","dataKey":"2fc50e3e5026f492f5e8b0d78b5c4acd"},"children":[]},"class":"reactR_markup"},"evals":[],"jsHooks":[]}</script>
 </div>
 <div class="m-1">
 <h4>Winner's Votes</h4>
-<div class="reactable html-widget html-fill-item-overflow-hidden html-fill-item" id="brownlow-live-winning-tally" style="width:auto;height:auto;"></div>
+<div class="reactable html-widget html-fill-item" id="brownlow-live-winning-tally" style="width:auto;height:auto;"></div>
 <script type="application/json" data-for="brownlow-live-winning-tally">{"x":{"tag":{"name":"Reactable","attribs":{"data":{"Votes":[],"Probability":[]},"columns":[{"id":"Votes","name":"Votes","type":"numeric","align":"left","minWidth":70},{"id":"Probability","name":"%","type":"numeric","align":"center","format":{"cell":{"digits":1,"percent":true},"aggregated":{"digits":1,"percent":true}},"minWidth":70,"style":{"fontWeight":"bold"}}],"sortable":false,"pagination":false,"className":"afl-table","theme":{"borderColor":"#dfe2e5","highlightColor":"#f0f5f9","cellPadding":"4px 5px","searchInputStyle":{"width":"100%"}},"language":{"filterPlaceholder":"search","noData":"","pageNext":"❯","pagePrevious":"❮","pageInfo":"{rowStart}–{rowEnd} of {rows} entries","pageNextLabel":"Next page","pagePreviousLabel":"Previous page"},"elementId":"brownlow-live-winning-tally","dataKey":"e40d2faa12bc4fa1a5bd5f5ca346982e"},"children":[]},"class":"reactR_markup"},"evals":[],"jsHooks":[]}</script>
 </div>
 <div class="m-1">
 <h4>Winning Margin</h4>
-<div class="reactable html-widget html-fill-item-overflow-hidden html-fill-item" id="brownlow-live-margin" style="width:auto;height:auto;"></div>
+<div class="reactable html-widget html-fill-item" id="brownlow-live-margin" style="width:auto;height:auto;"></div>
 <script type="application/json" data-for="brownlow-live-margin">{"x":{"tag":{"name":"Reactable","attribs":{"data":{"Margin":[],"Probability":[]},"columns":[{"id":"Margin","name":"Margin","type":"numeric","align":"left","minWidth":70},{"id":"Probability","name":"%","type":"numeric","align":"center","format":{"cell":{"digits":1,"percent":true},"aggregated":{"digits":1,"percent":true}},"minWidth":70,"style":{"fontWeight":"bold"}}],"sortable":false,"pagination":false,"className":"afl-table","theme":{"borderColor":"#dfe2e5","highlightColor":"#f0f5f9","cellPadding":"4px 5px","searchInputStyle":{"width":"100%"}},"language":{"filterPlaceholder":"search","noData":"","pageNext":"❯","pagePrevious":"❮","pageInfo":"{rowStart}–{rowEnd} of {rows} entries","pageNextLabel":"Next page","pagePreviousLabel":"Previous page"},"elementId":"brownlow-live-margin","dataKey":"a9d25248304aed7207027de325fa54bb"},"children":[]},"class":"reactR_markup"},"evals":[],"jsHooks":[]}</script>
 </div>
 </div>

@@ -19,22 +19,23 @@ southern Tasmania.">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Source+Sans+Pro:wght@400;700&display=swap" rel="stylesheet">
 
-<script src="site_libs/header-attrs-2.26/header-attrs.js"></script>
+<script src="site_libs/header-attrs-2.32/header-attrs.js"></script>
 <script src="site_libs/jquery-3.6.0/jquery-3.6.0.min.js"></script>
 <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
-<link href="site_libs/bootstrap-5.2.2/bootstrap.min.css" rel="stylesheet" />
-<script src="site_libs/bootstrap-5.2.2/bootstrap.bundle.min.js"></script>
-<script src="site_libs/bs3compat-0.4.2/transition.js"></script>
-<script src="site_libs/bs3compat-0.4.2/tabs.js"></script>
-<script src="site_libs/bs3compat-0.4.2/bs3compat.js"></script>
+<link href="site_libs/bootstrap-5.3.8/bootstrap.min.css" rel="stylesheet" />
+<script src="site_libs/bootstrap-5.3.8/bootstrap.bundle.min.js"></script>
+<script src="site_libs/bs3compat-0.12.0/transition.js"></script>
+<script src="site_libs/bs3compat-0.12.0/tabs.js"></script>
+<script src="site_libs/bs3compat-0.12.0/bs3compat.js"></script>
 <script src="site_libs/navigation-1.1/tabsets.js"></script>
 <script src="site_libs/core-js-2.5.3/shim.min.js"></script>
-<script src="site_libs/react-17.0.0/react.min.js"></script>
-<script src="site_libs/react-17.0.0/react-dom.min.js"></script>
-<script src="site_libs/reactwidget-1.0.0/react-tools.js"></script>
-<script src="site_libs/htmlwidgets-1.6.2/htmlwidgets.js"></script>
-<link href="site_libs/reactable-0.4.4/reactable.css" rel="stylesheet" />
-<script src="site_libs/reactable-binding-0.4.4/reactable.js"></script>
+<script src="site_libs/react-18.2.0/react.min.js"></script>
+<script src="site_libs/react-18.2.0/react-dom.min.js"></script>
+<script src="site_libs/reactwidget-2.0.0/react-tools.js"></script>
+<link href="site_libs/htmltools-fill-0.5.9/fill.css" rel="stylesheet" />
+<script src="site_libs/htmlwidgets-1.6.4/htmlwidgets.js"></script>
+<link href="site_libs/reactable-0.4.5/reactable.css" rel="stylesheet" />
+<script src="site_libs/reactable-binding-0.4.5/reactable.js"></script>
 <link href="site_libs/ionicons-2.0.1/css/ionicons.min.css" rel="stylesheet" />
 <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
      integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY="
@@ -430,12 +431,12 @@ from
 <div id="main-view" class="d-none">
 <div id="favourite-stops-view" class="d-none">
 <h3>Favourite stops</h3>
-<div class="reactable html-widget html-fill-item-overflow-hidden html-fill-item" id="favourite-stops-table" style="width:auto;height:auto;"></div>
+<div class="reactable html-widget html-fill-item" id="favourite-stops-table" style="width:auto;height:auto;"></div>
 <script type="application/json" data-for="favourite-stops-table">{"x":{"tag":{"name":"Reactable","attribs":{"data":{"id":[],"name":[]},"columns":[{"id":"id","name":"ID","type":"character","sortNALast":true,"minWidth":90,"align":"center","filterable":true,"cell":"function(cellInfo) { return stopIdDisplay(cellInfo) }","html":true},{"id":"name","name":"Name","type":"character","sortNALast":true,"minWidth":180,"align":"left","filterable":true,"cell":"function(cellInfo) { return stopNameDisplay(cellInfo, false) }","html":true}],"defaultSorted":[{"id":"id","desc":false}],"defaultPageSize":20,"showPageSizeOptions":true,"pageSizeOptions":[10,15,20,50],"striped":true,"showSortIcon":false,"className":"table-condensed","theme":{"borderColor":"#dfe2e5","highlightColor":"#f0f5f9","cellPadding":"4px 5px","searchInputStyle":{"width":"100%"}},"language":{"filterPlaceholder":"search","noData":"No entries found","pageNext":"❯","pagePrevious":"❮","pageInfo":"{rowStart}–{rowEnd} of {rows} entries","pageNextLabel":"Next page","pagePreviousLabel":"Previous page"},"elementId":"favourite-stops-table","dataKey":"5dc40ea424c797d5a17f22ec6182de9d"},"children":[]},"class":"reactR_markup"},"evals":["tag.attribs.columns.0.cell","tag.attribs.columns.1.cell"],"jsHooks":[]}</script>
 </div>
 <div id="stops-table-view">
 <h3>All stops</h3>
-<div class="reactable html-widget html-fill-item-overflow-hidden html-fill-item" id="stops-table" style="width:auto;height:auto;"></div>
+<div class="reactable html-widget html-fill-item" id="stops-table" style="width:auto;height:auto;"></div>
 <script type="application/json" data-for="stops-table">{"x":{"tag":{"name":"Reactable","attribs":{"data":{"id":[],"name":[],"latitude":[],"longitude":[],"distance":[]},"columns":[{"id":"id","name":"ID","type":"character","sortNALast":true,"minWidth":90,"align":"center","filterable":true,"cell":"function(cellInfo) { return stopIdDisplay(cellInfo) }","html":true},{"id":"name","name":"Name","type":"character","sortNALast":true,"minWidth":180,"align":"left","filterable":true,"cell":"function(cellInfo) { return stopNameDisplay(cellInfo, true) }","html":true},{"id":"latitude","name":"Latitude","type":"numeric","sortNALast":true,"minWidth":70,"align":"center","show":false,"format":{"cell":{"digits":2},"aggregated":{"digits":2}}},{"id":"longitude","name":"Longitude","type":"numeric","sortNALast":true,"minWidth":70,"align":"center","show":false,"format":{"cell":{"digits":2},"aggregated":{"digits":2}}},{"id":"distance","name":"Approx. Distance (km)","type":"numeric","sortNALast":true,"minWidth":70,"align":"center","show":false,"format":{"cell":{"digits":2},"aggregated":{"digits":2}}}],"defaultSorted":[{"id":"distance","desc":false},{"id":"id","desc":false}],"defaultPageSize":15,"showPageSizeOptions":true,"pageSizeOptions":[10,15,20,50],"striped":true,"showSortIcon":false,"className":"table-condensed","theme":{"borderColor":"#dfe2e5","highlightColor":"#f0f5f9","cellPadding":"4px 5px","searchInputStyle":{"width":"100%"}},"language":{"filterPlaceholder":"search","noData":"No entries found","pageNext":"❯","pagePrevious":"❮","pageInfo":"{rowStart}–{rowEnd} of {rows} entries","pageNextLabel":"Next page","pagePreviousLabel":"Previous page"},"elementId":"stops-table","dataKey":"3ab7636166ba8263e77341bb9878f2d6"},"children":[]},"class":"reactR_markup"},"evals":["tag.attribs.columns.0.cell","tag.attribs.columns.1.cell"],"jsHooks":[]}</script>
 </div>
 <div id="stops-display">
@@ -452,7 +453,7 @@ from
 <button id="favourite-button" class="btn btn-primary btn-sm my-2">Add favourite</button>
 <button id="default-button" class="btn btn-primary btn-sm my-2">Set default</button>
 <p id="refresh-time" class="small"></p>
-<div class="reactable html-widget html-fill-item-overflow-hidden html-fill-item" id="stops-display-table" style="width:auto;height:auto;"></div>
+<div class="reactable html-widget html-fill-item" id="stops-display-table" style="width:auto;height:auto;"></div>
 <script type="application/json" data-for="stops-display-table">{"x":{"tag":{"name":"Reactable","attribs":{"data":{"stopName":[],"route":[],"destination":[],"scheduledDuration":[],"scheduledTime":[],"isEstimate":[],"delay":[],"scheduledDurationNext":[],"scheduledTimeNext":[],"isEstimateNext":[]},"columns":[{"id":"stopName","name":"","type":"character","sortNALast":true,"minWidth":80,"align":"center","show":false},{"id":"route","name":"Route","type":"character","sortNALast":true,"minWidth":150,"align":"left","show":true,"cell":"function(cellInfo) { return routeDisplay(cellInfo) }","html":true,"className":"sticky","headerClassName":"sticky"},{"id":"destination","name":"Destination","type":"character","sortNALast":true,"minWidth":80,"align":"center","show":false},{"id":"scheduledDuration","name":"Mins","type":"numeric","sortNALast":true,"minWidth":45,"align":"center","cell":"function(cellInfo) { return scheduledDurationDisplay(cellInfo) }","html":true},{"id":"scheduledTime","name":"Time","type":"character","sortNALast":true,"minWidth":50,"align":"center"},{"id":"isEstimate","name":"","type":"numeric","sortNALast":true,"minWidth":80,"align":"center","show":false},{"id":"delay","name":"","type":"numeric","sortNALast":true,"minWidth":80,"align":"center","show":false},{"id":"scheduledDurationNext","name":"Mins","type":"numeric","sortNALast":true,"minWidth":80,"align":"center","show":false},{"id":"scheduledTimeNext","name":"Next","type":"character","sortNALast":true,"minWidth":50,"align":"center"},{"id":"isEstimateNext","name":"","type":"numeric","sortNALast":true,"minWidth":80,"align":"center","show":false}],"sortable":false,"defaultSorted":[{"id":"scheduledDuration","desc":false}],"defaultPageSize":20,"showPageSizeOptions":true,"pageSizeOptions":[10,15,20,50],"striped":true,"showSortIcon":false,"className":"","theme":{"borderColor":"#dfe2e5","highlightColor":"#f0f5f9","cellPadding":"2px 5px","searchInputStyle":{"width":"100%"}},"language":{"filterPlaceholder":"search","noData":"No entries found","pageNext":"❯","pagePrevious":"❮","pageInfo":"{rowStart}–{rowEnd} of {rows} entries","pageNextLabel":"Next page","pagePreviousLabel":"Previous page"},"elementId":"stops-display-table","dataKey":"33bf02d2341e7145270492115fa094db"},"children":[]},"class":"reactR_markup"},"evals":["tag.attribs.columns.1.cell","tag.attribs.columns.3.cell"],"jsHooks":[]}</script>
 <br/>
 <p class="small my-1">
