@@ -61,7 +61,6 @@ const stopsLoading = function (loading = true, error = false) {
         } else {
             //refreshError.classList.add("d-none");
         }
-
     }
 }
 
@@ -116,8 +115,6 @@ const extractStopDisplay = function (data) {
 }
 
 const fetchStopDisplay = function () {
-    routeDetails.innerHTML = `<h2>Bus Route ${route_number}</h2><hr>`;
-
     stopsLoading(true);
 
     stopDisplayOrigin = null;
@@ -140,6 +137,8 @@ const fetchStopDisplay = function () {
                     data;
                     // console.log(data)
 
+                    routeDetails.innerHTML = `<h2>Bus Route ${route_number}</h2><hr>`;
+                    
                     stopDisplayDestination = extractStopDisplay(data);
 
                     console.log({ stopDisplayOrigin, stopDisplayDestination });
@@ -169,6 +168,8 @@ const fetchStopDisplay = function () {
                     
                     let d = new Date();
                     document.getElementById("refresh-time").innerHTML = `Refreshed at <b>${d.toLocaleTimeString()}</b>, ${d.toLocaleDateString()}`;
+
+                    routeDetails.scrollIntoView();
                 });
         });
 }
