@@ -108,6 +108,10 @@ const extractStopDisplay = function (data) {
                 stopDisplay.scheduledTimeNext.push(formatTime(visit.estimatedDepartureTime));
                 stopDisplay.isEstimateNext.push(1);
             }
+        } else {
+            stopDisplay.scheduledDurationNext.push(null);
+            stopDisplay.scheduledTimeNext.push(null);
+            stopDisplay.isEstimateNext.push(0);
         }
     });
 
@@ -135,7 +139,7 @@ const fetchStopDisplay = function () {
                 .then((res) => res.json())
                 .then((data) => {
                     data;
-                    // console.log(data)
+                    console.log(data)
 
                     routeDetails.innerHTML = `<h2>Bus Route ${route_number}</h2><hr>`;
 
@@ -147,7 +151,9 @@ const fetchStopDisplay = function () {
                     stopDisplayOrigin.route.forEach((route, index) => {
                         if (route == route_number) {
                             is_origin = true;
-                            routeDetails.innerHTML += `<p><span class="fs-3"><b>${stopDisplayOrigin.scheduledTime[index]}</b> (${stopDisplayOrigin.scheduledDuration[index]} min)</span> ${stopDisplayOrigin.isEstimate[index] ? "" : "(estimated)"}</p>`;
+                            routeDetails.innerHTML += `<p class="mb-1"><span class="fs-3"><b>${stopDisplayOrigin.scheduledTime[index]}</b> (${stopDisplayOrigin.scheduledDuration[index]} min)</span> ${stopDisplayOrigin.isEstimate[index] ? "(live tracking)" : "(scheduled)"}</p>`;
+                            if (stopDisplayOrigin.scheduledTimeNext[index])
+                                routeDetails.innerHTML += `<p><span class="fs-5">Next: <b>${stopDisplayOrigin.scheduledTimeNext[index]}</b></span></p>`;
                         }
                     });
 
@@ -157,7 +163,9 @@ const fetchStopDisplay = function () {
                     stopDisplayDestination.route.forEach((route, index) => {
                         if (route == route_number) {
                             is_destination = true;
-                            routeDetails.innerHTML += `<p><span class="fs-3"><b>${stopDisplayDestination.scheduledTime[index]}</b> (${stopDisplayDestination.scheduledDuration[index]} min)</span> ${stopDisplayDestination.isEstimate[index] ? "" : "(estimated)"}</p>`;
+                            routeDetails.innerHTML += `<p class="mb-1"><span class="fs-3"><b>${stopDisplayDestination.scheduledTime[index]}</b> (${stopDisplayDestination.scheduledDuration[index]} min)</span> ${stopDisplayDestination.isEstimate[index] ? "(live tracking)" : "(scheduled)"}</p>`;
+                            if (stopDisplayDestination.scheduledTimeNext[index])
+                                routeDetails.innerHTML += `<p><span class="fs-5">Next: <b>${stopDisplayDestination.scheduledTimeNext[index]}</b></span></p>`;
                         }
                     });
 
@@ -165,7 +173,7 @@ const fetchStopDisplay = function () {
 
                     stopsLoading(false);
                     pageLoading(false);
-                    
+
                     let d = new Date();
                     document.getElementById("refresh-time").innerHTML = `Refreshed at <b>${d.toLocaleTimeString()}</b>, ${d.toLocaleDateString()}`;
 

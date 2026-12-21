@@ -425,6 +425,10 @@ const fetchStopDisplay = function () {
                             stopDisplay.scheduledTimeNext.push(formatTime(visit.estimatedDepartureTime));
                             stopDisplay.isEstimateNext.push(1);
                         }
+                    } else {
+                        stopDisplay.scheduledDurationNext.push(null);
+                        stopDisplay.scheduledTimeNext.push(null);
+                        stopDisplay.isEstimateNext.push(0);
                     }
                 });
 
