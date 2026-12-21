@@ -5,7 +5,7 @@ routeDetails = document.getElementById("route-details");
 // const stop_destination = 7015001;
 // const route_number = "634";
 
-const stop_origin = 7000006;
+const stop_origin = 7000035;
 const stop_destination = 7000011;
 const route_number = "501";
 
@@ -138,7 +138,7 @@ const fetchStopDisplay = function () {
                     // console.log(data)
 
                     routeDetails.innerHTML = `<h2>Bus Route ${route_number}</h2><hr>`;
-                    
+
                     stopDisplayDestination = extractStopDisplay(data);
 
                     console.log({ stopDisplayOrigin, stopDisplayDestination });
