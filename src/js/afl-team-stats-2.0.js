@@ -5,7 +5,7 @@ const statsColumns = {
     "For": [
         "Players", "Age", "Experience", "RatingPoints", "Supercoach", "DreamTeamPoints", "CoachesVotes", "ForwardHalf", "TimeInPossession",
         "Kicks", "Handballs", "Disposals", "DisposalEfficiency", "KickingEfficiency", "HandballEfficiency", "KickPercentage", "DisposalsPerOppositionTackle", "Inside50s", "Rebound50s", "Rebound50sPerOppositionInside50s",
-        "MetresGained", "MetresGainedPerDisposal", "KickMetresGained", "KickMetresGainedPerKick", "HandballMetresGained", "HandballMetresGainedPerHandball",
+        "MetresGained", "MetresGainedPerDisposal", "KickMetresGained", "KickMetresGainedPerKick", "HandballMetresGained", "HandballMetresGainedPerHandball", "Aggressiveness", "KickAggressiveness",
         "Clangers", "DisposalsPerClanger", "Turnovers", "DisposalsPerTurnover", "DisposalRetentionPercentage", "KickIntoF50RetentionPercentage",
         "Equity_PreClearance", "Equity_PostClearance", "Equity_Possession", "Equity_BallUse", "xThreatPerKick", "ThreatRating", "xRetainPerKick", "RetentionRating",
         "ContestedPossessions", "UncontestedPossessions", "TotalPossessions", "ContestedPossessionRate", "Intercepts", "GroundBallGets", "GroundBallGetsForward50", "GroundBallGetsDefensive50", "HardBallGets", "LooseBallGets", "PostClearanceContestedPossessions", "PostClearanceGroundBallGets", "GathersFromHitout", "CrumbingPossessions", "HandballReceives",
@@ -23,7 +23,7 @@ const statsColumns = {
     "Against": [
         "RatingPoints_Opposition", "Supercoach_Opposition", "DreamTeamPoints_Opposition", "CoachesVotes_Opposition", "TimeInPossession_Opposition",
         "Kicks_Opposition", "Handballs_Opposition", "Disposals_Opposition", "DisposalEfficiency_Opposition", "KickingEfficiency_Opposition", "HandballEfficiency_Opposition", "OppositionDisposalsPerTackle", "Inside50s_Opposition", "Rebound50s_Opposition", "OppositionRebound50sPerInside50s",
-        "MetresGained_Opposition", "MetresGainedPerDisposal_Opposition", "KickMetresGained_Opposition", "KickMetresGainedPerKick_Opposition", "HandballMetresGained_Opposition", "HandballMetresGainedPerHandball_Opposition",
+        "MetresGained_Opposition", "MetresGainedPerDisposal_Opposition", "KickMetresGained_Opposition", "KickMetresGainedPerKick_Opposition", "HandballMetresGained_Opposition", "HandballMetresGainedPerHandball_Opposition", "Aggressiveness_Opposition", "KickAggressiveness_Opposition",
         "Clangers_Opposition", "DisposalsPerClanger_Opposition", "Turnovers_Opposition", "DisposalsPerTurnover_Opposition", "DisposalRetentionPercentage_Opposition", "KickIntoF50RetentionPercentage_Opposition",
         "Equity_PreClearance_Opposition", "Equity_PostClearance_Opposition", "Equity_Possession_Opposition", "Equity_BallUse_Opposition",
         "xThreatPerKick_Opposition", "ThreatRating_Opposition", "xRetainPerKick_Opposition", "RetentionRating_Opposition",

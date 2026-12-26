@@ -34,7 +34,7 @@ const statsColumnsAll = ["RatingPoints_Avg", "Supercoach_Avg",
     "DreamTeamPoints_Avg", "CoachesVotes_Total", "CoachesVotes_Avg", "CoachesVotes_MatchesPolled", "BnFVotes_Total", "TimeOnGround", "Kicks", "Handballs", "Disposals",
     "DisposalEfficiency", "KickingEfficiency", "HandballEfficiency", "DisposalRetentionPercentage", "KicksIntoF50", "KickIntoF50RetentionPercentage", "KickPercentage", "Inside50s", "Rebound50s",
     "Clangers", "DisposalsPerClanger", "Turnovers", "DisposalsPerTurnover",
-    "MetresGained", "MetresGainedPerDisposal", "AssistedMetresGained", "NetMetresGained", "KickMetresGained", "RetainedMetresGained", "KickMetresGainedPerKick", "HandballMetresGained", "HandballMetresGainedPerHandball",
+    "MetresGained", "MetresGainedPerDisposal", "AssistedMetresGained", "NetMetresGained", "KickMetresGained", "RetainedMetresGained", "KickMetresGainedPerKick", "HandballMetresGained", "HandballMetresGainedPerHandball", "Aggressiveness", "KickAggressiveness",
     "Equity_PreClearance", "Equity_PostClearance", "Equity_Possession", "Equity_BallUse", "xThreatPerKick", "ThreatRating", "xRetainPerKick", "RetentionRating",
     "ContestedPossessions", "UncontestedPossessions", "TotalPossessions", "ContestedPossessionRate", "Intercepts",
     "GroundBallGets", "GroundBallGetsForward50", "GroundBallGetsDefensive50", "HardBallGets", "LooseBallGets", "PostClearanceContestedPossessions", "PostClearanceGroundBallGets", "GathersFromHitout", "CrumbingPossessions", "HandballReceives",
@@ -65,7 +65,7 @@ const statsColumns = {
         "Kicks": "Kicks", "Handballs": "Handballs", "Disposals": "Disposals", "KickPercentage": "Kick %",
         "Inside50s": "Inside 50s", "Rebound50s": "Rebound 50s", "MetresGained": "Metres Gained", "MetresGainedPerDisposal": "Metres Gained Per Disposal",
         "AssistedMetresGained": "Assisted Metres Gained", "NetMetresGained": "Net Metres Gained", "RetainedMetresGained": "Retained Metres Gained", "KickMetresGained": "Kick Metres Gained", "KickMetresGainedPerKick": "Kick Metres Gained / Kick",
-        "HandballMetresGained": "Handball Metres Gained", "HandballMetresGainedPerHandball": "Handball Metres Gained / Handball"
+        "HandballMetresGained": "Handball Metres Gained", "HandballMetresGainedPerHandball": "Handball Metres Gained / Handball", "Aggressiveness": "Aggressiveness", "KickAggressiveness": "Kick Aggressiveness"
     },
     "Disposal Efficiency": {
         "KickingEfficiency": "Kicking Efficiency", "HandballEfficiency": "Handball Efficiency", "DisposalEfficiency": "Disposal Efficiency",
