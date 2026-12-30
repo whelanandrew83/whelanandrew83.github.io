@@ -350,7 +350,7 @@ const updateChart = function (animation = false) {
     chart.options.scales.y.title.text = yLabel;
     chart.options.plugins.tooltip.callbacks.label = function (context) {
         let tooltip = xLabel + ": " + context.parsed.x.toFixed(xDec);
-        tooltip += ", " + yLabel + ": " + context.parsed.y.toFixed(yDec);
+        tooltip += "  |  " + yLabel + ": " + context.parsed.y.toFixed(yDec);
         return tooltip;
     };
     chart.options.plugins.tooltip.callbacks.beforeLabel = function (context) {
@@ -407,6 +407,15 @@ const chart = new Chart(ctx, {
                         weight: "bold"
                     }
                 },
+                grid: {
+                    color: function (context) {
+                        if (context.tick.value == 0) {
+                            return "#878787"
+                        } else {
+                            return "#f5f5f5"
+                        }
+                    }
+                },
                 ticks: {
                     callback: function (value, index, ticks) {
                         if (parseInt(value) >= 1000) {
@@ -423,6 +432,15 @@ const chart = new Chart(ctx, {
                     text: "",
                     font: {
                         weight: "bold"
+                    }
+                },
+                grid: {
+                    color: function (context) {
+                        if (context.tick.value == 0) {
+                            return "#878787"
+                        } else {
+                            return "#f5f5f5"
+                        }
                     }
                 },
                 ticks: {

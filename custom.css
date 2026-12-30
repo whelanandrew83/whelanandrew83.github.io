@@ -84,6 +84,19 @@ html {
 /* .dropdown-menu {
   background-color: #670099;
 } */
+
+.dropdown>a:hover {
+  color: #d79ff5;
+}
+
+.dropdown-menu>li>a:hover {
+  color: #d79ff5;
+}
+
+.navbar-nav>li>a:hover {
+  color: #d79ff5;
+}
+
 .navbar-nav>li>a {
   position: relative;
 }
