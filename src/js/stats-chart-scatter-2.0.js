@@ -365,8 +365,8 @@ const updateChart = function (animation = false) {
         data: data,
         pointRadius: 4,
         order: 2,
-        borderColor: '#58afed',
-        backgroundColor: '#9ad0f5'
+        borderColor: '#670099aa',
+        backgroundColor: '#d79ff5aa'
     }
     if (Object.keys(pointStyleImages).length > 0 && pointStylesHighlight.length == 0 && pointStyles.length <= 50) {
         dataset.pointStyle = pointStyles;
@@ -378,8 +378,8 @@ const updateChart = function (animation = false) {
             data: dataHighlight,
             pointRadius: 4,
             order: 1,
-            borderColor: '#ed5858',
-            backgroundColor: '#f59a9a'
+            borderColor: '#ff8300',
+            backgroundColor: '#ffce99'
         }
         if (Object.keys(pointStyleImages).length > 0 && pointStylesHighlight.length <= 50) {
             datasetHighlight.pointStyle = pointStylesHighlight;
@@ -472,7 +472,8 @@ const chart = new Chart(ctx, {
                     text: "",
                     font: {
                         weight: "bold"
-                    }
+                    },
+                    color: "#333333"
                 },
                 grid: {
                     color: function (context) {
@@ -484,6 +485,7 @@ const chart = new Chart(ctx, {
                     }
                 },
                 ticks: {
+                    color: "#333333",
                     callback: function (value, index, ticks) {
                         if (parseInt(value) >= 1000) {
                             return value.toString();
@@ -499,7 +501,8 @@ const chart = new Chart(ctx, {
                     text: "",
                     font: {
                         weight: "bold"
-                    }
+                    },
+                    color: "#333333"
                 },
                 grid: {
                     color: function (context) {
@@ -511,6 +514,7 @@ const chart = new Chart(ctx, {
                     }
                 },
                 ticks: {
+                    color: "#333333",
                     callback: function (value, index, ticks) {
                         if (parseInt(value) >= 1000) {
                             return value.toString();

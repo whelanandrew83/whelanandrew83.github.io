@@ -682,7 +682,8 @@ const chart = new Chart(ctx, {
                     font: {
                         size: 14,
                         weight: "bold"
-                    }
+                    },
+                    color: "#333333"
                 },
                 grid: {
                     color: function (context) {
@@ -696,6 +697,7 @@ const chart = new Chart(ctx, {
                 min: -Math.ceil(Math.abs(range_x[0]) / 0.5 * 1.01) * 0.5,
                 max: Math.ceil(Math.abs(range_x[1]) / 0.5 * 1.01) * 0.5,
                 ticks : {
+                  color: "#333333",
                   callback: function(value) {
                     return `${value >= 0 ? "+" : ""}${numberFormatter.format(value)}`;
                   }
@@ -708,7 +710,8 @@ const chart = new Chart(ctx, {
                     font: {
                         size: 14,
                         weight: "bold"
-                    }
+                    },
+                    color: "#333333"
                 },
                 grid: {
                     color: function (context) {
@@ -722,6 +725,7 @@ const chart = new Chart(ctx, {
                 min: -Math.ceil(Math.abs(range_y[0]) / 0.5 * 1.01) * 0.5,
                 max: Math.ceil(Math.abs(range_y[1]) / 0.5 * 1.01) * 0.5,
                 ticks : {
+                  color: "#333333",
                   callback: function(value) {
                     return `${value >= 0 ? "+" : ""}${numberFormatter.format(value)}`;
                   }
