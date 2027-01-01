@@ -517,16 +517,15 @@ Premiership Window
 </div>
 <div class="container-fluid">
 <div class="row">
-<div class="chart-container"
-style="position: relative; margin:auto; height:45vw; width:100%; max-height:600px">
+<div class="chart-container" style="height: 80svh; max-height:750px">
 <canvas id="window-chart">
 </canvas>
 </div>
 </div>
-<p class="py-3">
+<p class="my-2">
 Chart built using
 <a href="https://www.chartjs.org" target="_blank">chartjs.org</a>
-<p>
+</p>
 </div>
 </div>
 </div>
@@ -674,6 +673,7 @@ const chart = new Chart(ctx, {
         datasets: datasets
     },
     options: {
+        maintainAspectRatio: false,
         scales: {
             x: {
                 title: {
@@ -763,9 +763,6 @@ const chart = new Chart(ctx, {
     }
 });
 </script>
-</div>
-</div>
-</div>
 </main>
 
 <footer>

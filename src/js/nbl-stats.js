@@ -28,8 +28,8 @@ const filterColumns = {
     "Steals_A": "Steals per game",
     "Turnovers_A": "Turnovers per game",
     "Blocks_A": "Blocks per game",
-    "Points_A": "Points per game",
-    "PlusMinusPoints_A": "Plus-Minus points per game"
+    "Points_A": "Points per game"//,
+    // "PlusMinusPoints_A": "Plus-Minus points per game"
 }
 
 const filterColumnsDefault = ['Matches', 'Minutes_A']

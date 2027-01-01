@@ -465,6 +465,7 @@ const chart = new Chart(ctx, {
         datasets: []
     },
     options: {
+        maintainAspectRatio: false,
         scales: {
             x: {
                 title: {

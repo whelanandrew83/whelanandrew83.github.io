@@ -19,7 +19,7 @@ const chartColumns = {
     "Turnovers_A": { name: "Turnovers" },
     "Blocks_A": { name: "Blocks" },
     "Points_A": { name: "Points" },
-    "PlusMinusPoints_A": { name: "Plus-Minus points" },
+    // "PlusMinusPoints_A": { name: "Plus-Minus points" },
     "TOR": { name: "Turnover ratio" },
     "PPP": { name: "Points per possession" },
     "PIE": { name: "Player Impact Estimate" },
@@ -30,7 +30,7 @@ const chartColumns = {
 };
 
 const defaultX = 'Points_A';
-const defaultY = 'PlusMinusPoints_A';
+const defaultY = 'Assists_A';
 const reactableId = 'player-stats-table';
 
 let labelColumns = ['Player', 'Team'];
